@@ -2,7 +2,7 @@
 
 namespace Lab2_OOP
 {
-    internal class Task2
+    internal class Class2
     {
         public static void Run()
         {

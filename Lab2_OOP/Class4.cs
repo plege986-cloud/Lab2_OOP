@@ -3,7 +3,7 @@ using System.Data;
 
 namespace Lab2_OOP
 {
-    internal class Task4
+    internal class Class4
     {
         public static void Run()
         {

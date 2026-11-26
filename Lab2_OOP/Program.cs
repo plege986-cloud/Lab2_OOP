@@ -21,16 +21,16 @@ namespace Lab2_OOP
                 switch (Console.ReadLine())
                 {
                     case "1":
-                        Task1.Run();
+                        Class1.Run();
                         break;
                     case "2":
-                        Task2.Run();
+                        Class2.Run();
                         break;
                     case "3":
-                        Task3.Run();
+                        Class3.Run();
                         break;
                     case "4":
-                        Task4.Run();
+                        Class4.Run();
                         break;
                     case "0":
                         return;
